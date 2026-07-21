@@ -1,3 +1,3 @@
 # Snack Shack
 ## Features
-- [ ] (add your feature here)
+- [x] Tip jar — customers can add a $1 or $2 tip.
