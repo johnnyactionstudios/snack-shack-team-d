@@ -15,6 +15,10 @@ function calculateTotal(order) {
 
   // === PRICING RULES — add your rule directly below this line ===
 
+  const tax = Math.round(total * 0.13 * 100) / 100;
+  total += tax;
+  order.lines.push({ id: "tax-line", label: "Tax", amount: tax });
+
   const tip = order.tip || 0;
   total += tip;
 
